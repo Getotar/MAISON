@@ -5,6 +5,16 @@ import { ImageWithFallback } from "./ImageWithFallback";
 import type { Product } from "../data/products";
 import { useCart } from "../context/CartContext";
 
+const typeGradients: Record<string, string> = {
+  "Цитрусовый": "radial-gradient(ellipse at 50% 30%, #122a3a 0%, #0a1620 60%, #060d14 100%)",
+  "Свежий": "radial-gradient(ellipse at 50% 30%, #0f2e33 0%, #091a1e 60%, #050e12 100%)",
+  "Древесный": "radial-gradient(ellipse at 50% 30%, #2a1c0e 0%, #1a1008 60%, #0d0804 100%)",
+  "Восточный": "radial-gradient(ellipse at 50% 30%, #2e180c 0%, #1a0f06 60%, #0d0803 100%)",
+  "Кожаный": "radial-gradient(ellipse at 50% 30%, #2a1215 0%, #180a0c 60%, #0d0507 100%)",
+  "Табачный": "radial-gradient(ellipse at 50% 30%, #281a10 0%, #180f08 60%, #0d0804 100%)",
+  "Фруктовый": "radial-gradient(ellipse at 50% 30%, #2a1528 0%, #1a0c18 60%, #0d060c 100%)",
+};
+
 export function ProductModal({
   product,
   onClose,
@@ -37,7 +47,10 @@ export function ProductModal({
             style={{ borderRadius: 24 }}
           >
             {/* Image */}
-            <div className="relative aspect-[4/3] md:aspect-square overflow-hidden rounded-t-[24px] md:rounded-t-none md:rounded-l-[24px]">
+            <div
+              className="relative aspect-[4/3] md:aspect-square overflow-hidden rounded-t-[24px] md:rounded-t-none md:rounded-l-[24px]"
+              style={{ background: typeGradients[product.type] || "#111" }}
+            >
               <ImageWithFallback
                 src={product.img}
                 alt={product.name}

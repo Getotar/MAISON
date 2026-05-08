@@ -49,7 +49,7 @@ const raw: RawProduct[] = [
       heart: ["Имбирь", "Амбретта"],
       base: ["Амброксан", "Мускус", "Пачули", "Ветивер"],
     },
-    img: "https://images.unsplash.com/photo-1772191399367-91ed8d95664b?w=900",
+    img: "/images/perfumes/tygar_final.jpg",
     desc: "Контрастный цитрусово-древесный аккорд: сияющий грейпфрут встречает глубокую амбру.",
   },
   {
@@ -62,7 +62,7 @@ const raw: RawProduct[] = [
       heart: ["Имбирь"],
       base: ["Амбра"],
     },
-    img: "https://images.unsplash.com/photo-1774682060992-4ae4fb77e73f?w=900",
+    img: "/images/perfumes/afternoon_swim_final.jpg",
     desc: "Энергичный всплеск цитрусов — солнечное послеполуденное купание в аромате.",
   },
   {
@@ -75,7 +75,7 @@ const raw: RawProduct[] = [
       heart: ["Нероли", "Имбирь", "Корица"],
       base: ["Амброксан", "Чёрный чай", "Ладан", "Гваяковое дерево"],
     },
-    img: "https://images.unsplash.com/photo-1774682060997-f8959850a7d4?w=900",
+    img: "/images/perfumes/imagination_final.jpg",
     desc: "Щедрый амброксан и китайский чай — воображение, обращённое в аромат.",
   },
   {
@@ -88,7 +88,7 @@ const raw: RawProduct[] = [
       heart: ["Водные ноты", "Розмарин", "Шалфей", "Герань"],
       base: ["Амброксан", "Амбра", "Лабданум"],
     },
-    img: "https://images.unsplash.com/photo-1759794108525-94ff060da692?w=900",
+    img: "/images/perfumes/limmensite_final.jpg",
     desc: "Бескрайний горизонт: свежий грейпфрут и имбирь над тёплой амброй.",
   },
   {
@@ -101,7 +101,7 @@ const raw: RawProduct[] = [
       heart: ["Ананас", "Жасмин", "Пачули"],
       base: ["Берёза", "Амброксан", "Кедр", "Дубовый мох", "Мускус"],
     },
-    img: "https://images.unsplash.com/photo-1774682061055-3bfe402e5a12?w=900",
+    img: "/images/perfumes/aventus_final.jpg",
     desc: "Культовый аромат силы и успеха: ананас, берёза и дымный кедр.",
   },
   {
@@ -114,7 +114,7 @@ const raw: RawProduct[] = [
       heart: ["Амбра", "Ладан", "Цистус", "Опопонакс"],
       base: ["Кожа", "Уд", "Пачули", "Сандал"],
     },
-    img: "https://images.unsplash.com/photo-1758871992965-836e1fb0f9bc?w=900",
+    img: "/images/perfumes/interlude_man_final.jpg",
     desc: "Хаос и гармония: дымный ладан, жжёная кожа и удовое дерево.",
   },
   {
@@ -127,7 +127,7 @@ const raw: RawProduct[] = [
       heart: ["Смолы", "Табак", "Кофе", "Корица"],
       base: ["Уд", "Ладан", "Амбра", "Мускус", "Бобы тонка"],
     },
-    img: "https://images.unsplash.com/photo-1554948419-1939083b12cf?w=900",
+    img: "/images/perfumes/black_afgano_final.jpg",
     desc: "Тёмный, смолистый и гипнотический — наркотическая глубина уда и дыма.",
   },
   {
@@ -140,7 +140,7 @@ const raw: RawProduct[] = [
       heart: ["Акигаловуд", "Кедр"],
       base: ["Ветивер", "Мускус", "Бобы тонка"],
     },
-    img: "https://images.unsplash.com/photo-1709294993903-f6d8ef544e55?w=900",
+    img: "/images/perfumes/the_hedonist_final.jpg",
     desc: "Путешествие без конечного пункта: кедр и ветивер — первозданная сила земли.",
   },
   {
@@ -153,7 +153,7 @@ const raw: RawProduct[] = [
       heart: ["Морские водоросли", "Калон", "Гедион"],
       base: ["Мускус", "Амброксан", "Кедр"],
     },
-    img: "https://images.unsplash.com/photo-1769625310883-6c87ed402d6f?w=900",
+    img: "/images/perfumes/megamare_final.jpg",
     desc: "Бесконечное дыхание океана: солёная сила моря в концентрированной форме.",
   },
   // ── Категория 2 ──
@@ -167,7 +167,7 @@ const raw: RawProduct[] = [
       heart: ["Ананас", "Жасмин", "Бобы тонка"],
       base: ["Ваниль", "Пачули"],
     },
-    img: "https://images.unsplash.com/photo-1590736704728-f4730bb30770?w=900",
+    img: "/images/perfumes/madawi_gold_final.jpg",
     desc: "Гурманский восточный шедевр: кардамон, тонка и бархатная ваниль.",
   },
   {
@@ -180,7 +180,7 @@ const raw: RawProduct[] = [
       heart: ["Жасмин самбак", "Чёрная кожа"],
       base: ["Пачули", "Белый мох", "Амбра"],
     },
-    img: "https://images.unsplash.com/photo-1594035910387-fea081ae7215?w=900",
+    img: "/images/perfumes/ombre_leather_final.jpg",
     desc: "Сердце американского запада: богатая чёрная кожа с дикой красотой жасмина.",
   },
   {
@@ -193,7 +193,7 @@ const raw: RawProduct[] = [
       heart: ["Бобы тонка", "Табачный цвет", "Ваниль", "Какао"],
       base: ["Сухофрукты", "Древесные ноты"],
     },
-    img: "https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=900",
+    img: "/images/perfumes/tobacco_vanille_final.jpg",
     desc: "Тёплая иконическая смесь табака, ванили и сладкого древесного сока.",
   },
   {
@@ -206,7 +206,7 @@ const raw: RawProduct[] = [
       heart: ["Фиалка", "Китайский османтус"],
       base: ["Акигаловуд", "Бессмертник"],
     },
-    img: "https://images.unsplash.com/photo-1595425964272-fc617fa19dfa?w=900",
+    img: "/images/perfumes/ganymede_final.jpg",
     desc: "Минеральная элегантность: фиалка и замша на орбите спутника Юпитера.",
   },
   {
@@ -219,7 +219,7 @@ const raw: RawProduct[] = [
       heart: ["Ландыш"],
       base: ["Гелиотроп", "Сандал", "Ваниль", "Пачули", "Мускус"],
     },
-    img: "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=900",
+    img: "/images/perfumes/kirke_final.jpg",
     desc: "Пьянящий фруктовый коктейль: маракуйя и персик на бархатном сандале.",
   },
   {
@@ -232,7 +232,7 @@ const raw: RawProduct[] = [
       heart: ["Дуб", "Корица"],
       base: ["Бобы тонка", "Сандал", "Ваниль", "Пралине"],
     },
-    img: "https://images.unsplash.com/photo-1541643600914-78b084683601?w=900",
+    img: "/images/perfumes/angels_share_final.jpg",
     desc: "Доля ангелов: выдержанный коньяк, дубовая бочка и бархатная ваниль.",
   },
   {
@@ -245,7 +245,7 @@ const raw: RawProduct[] = [
       heart: ["Кокос", "Кипарис", "Ирис"],
       base: ["Кедр", "Сандал", "Бобы тонка"],
     },
-    img: "https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=900",
+    img: "/images/perfumes/le_beau_final.jpg",
     desc: "Тропическая свежесть: ананас и кокос на базе тёплого сандала.",
   },
   {
@@ -258,7 +258,7 @@ const raw: RawProduct[] = [
       heart: ["Роза", "Уд", "Кожа"],
       base: ["Амбра", "Дубовый мох", "Бобы тонка", "Коричневый сахар", "Белый мускус"],
     },
-    img: "https://images.unsplash.com/photo-1610461888750-10bfc601b874?w=900",
+    img: "/images/perfumes/arabians_tonka_final.jpg",
     desc: "Бестселлер Montale: обволакивающий уд, роза и тонка в восточном шлейфе.",
   },
 ];
