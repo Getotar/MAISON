@@ -5,6 +5,16 @@ import { ProductModal } from "./ProductModal";
 import { products, type Product } from "../data/products";
 import { useSearch } from "../context/SearchContext";
 
+const typeGradients: Record<string, string> = {
+  "Цитрусовый": "radial-gradient(ellipse at 50% 30%, #122a3a 0%, #0a1620 60%, #060d14 100%)",
+  "Свежий": "radial-gradient(ellipse at 50% 30%, #0f2e33 0%, #091a1e 60%, #050e12 100%)",
+  "Древесный": "radial-gradient(ellipse at 50% 30%, #2a1c0e 0%, #1a1008 60%, #0d0804 100%)",
+  "Восточный": "radial-gradient(ellipse at 50% 30%, #2e180c 0%, #1a0f06 60%, #0d0803 100%)",
+  "Кожаный": "radial-gradient(ellipse at 50% 30%, #2a1215 0%, #180a0c 60%, #0d0507 100%)",
+  "Табачный": "radial-gradient(ellipse at 50% 30%, #281a10 0%, #180f08 60%, #0d0804 100%)",
+  "Фруктовый": "radial-gradient(ellipse at 50% 30%, #2a1528 0%, #1a0c18 60%, #0d060c 100%)",
+};
+
 export function ProductGrid() {
   const [selected, setSelected] = useState<Product | null>(null);
   const [filter, setFilter] = useState("Все");
@@ -121,11 +131,15 @@ export function ProductGrid() {
               whileHover={{ y: -6 }}
               className="group text-left"
             >
-              <div className="relative aspect-[4/5] overflow-hidden glass mb-4 transition-all duration-500 group-hover:glow-orange-strong">
+              <div
+                className="relative aspect-[4/5] overflow-hidden glass mb-4 transition-all duration-500 group-hover:glow-orange-strong"
+                style={{ background: typeGradients[p.type] || "#111" }}
+              >
                 <ImageWithFallback
                   src={p.img}
                   alt={p.name}
-                  className="w-full h-full object-cover group-hover:scale-[1.05] transition duration-700"
+                  className="w-full h-full object-contain group-hover:scale-[1.05] transition duration-700 p-3"
+                  style={{ mixBlendMode: "multiply" }}
                 />
                 {/* Orange glow overlay on hover */}
                 <div className="absolute inset-0 bg-gradient-to-t from-[#FF5733]/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
